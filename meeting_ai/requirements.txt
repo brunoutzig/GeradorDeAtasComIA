@@ -1,0 +1,7 @@
+openai
+whisper
+pydub
+python-dotenv
+reportlab
+pyannote.audio
+mutagen

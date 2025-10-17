@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador de Atas de Reunião</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📝 Gerador de Atas de Reunião com IA</h1>
+
+    <form id="uploadForm" method="POST" enctype="multipart/form-data" action="/processar">
+      <label for="tipo">Tipo de entrada:</label>
+      <select name="tipo" id="tipo">
+        <option value="audio">Áudio</option>
+        <option value="texto">Texto</option>
+      </select>
+
+      <label for="arquivo">Selecione o arquivo:</label>
+      <input type="file" name="arquivo" id="arquivo" required />
+
+      <button type="submit">Gerar Ata</button>
+    </form>
+
+    <div id="resultado">
+      <!-- Ata gerada será exibida aqui -->
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
